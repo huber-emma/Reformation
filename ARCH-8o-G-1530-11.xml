@@ -10,7 +10,7 @@
         </edition>
         <respStmt>
           <resp> Edited by </resp>
-          <persName>Yijing Shi<lb/>
+          <persName>Yijing Shi and Anna-Luisa Oester<lb/>
           </persName>
           
         </respStmt>
@@ -68,7 +68,7 @@
         
       </sourceDesc>
     </fileDesc>
-    <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><encodingDesc>
+    <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><encodingDesc>
       <projectDesc>
         <p>Created by encoding transcription from printed text.
         </p>
@@ -141,7 +141,9 @@
                 <lb/>vnd eintrechtiglich regiret vnd zubracht werde / das
                 <lb/>ein iglicher thue was yhm befolhen ist / vnd niemand
                 <lb/>sich vergreiffe an eines andern ampt / guͤter odder per<lb break="no"/>son. Darumb hat er auch den segen dazu gesprochen /
-                <lb/>vnd daran gehenget / Qui faciet ea viuet in eis / das ist/<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-a2v.jpg" n="a2v"/>
+                <lb/>vnd daran gehenget / Qui faciet ea viuet in eis / das
+                <lb/><fw type="catch">ist/</fw>
+                <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-a2v.jpg" n="a2v"/>
                 
                 <lb/>ist / Wer auff erden vnd fur der welt from ist / soles<lb/>auch geniessen / das yhm wolgehe vnd lange lebe.
               </p>
@@ -161,14 +163,23 @@
               </p>
         
               <p>
-                <lb/>Das ist kurtz die meinung vnd gantzes wesen die#<lb break="no"/>ser frömkeit auff erden / Da zu gehöret nu weiter / das
+                <lb/>Das ist kurtz die meinung vnd gantzes wesen die#
+                <lb break="no"/>ser frömkeit auff erden / Da zu gehöret nu weiter / das
                 <lb/>man solchs wol treibe / vnd die leute ermane / das sich
                 <lb/>yderman selbs dazu halte / vnd vleissige mit lust vnd
-                <lb/>liebe zuthuen / das er nicht duͤrffe dazu getrieben wer#<lb break="no"/>de mit zwang vnd straffe. Die vermanung aber ste#<lb break="no"/>het darinn / das man furhalte Gottes gebot vnd be#<lb break="no"/>fehl / einem iglichen stand auff erden / wie er sie geord<lb break="no"/>net vnd ausgeteilet hat / auffgelegt. Dasselbige sol
-                <lb/>man ansehen vnd gros achten / vnd lust daraus schep<lb break="no"/>ffen / das man von hertzen gerne thue / was einem igli#<lb break="no"/>chen ynn seinem stand zustehet. Als wenn er spricht /
+                <lb/>liebe zuthuen / das er nicht duͤrffe dazu getrieben wer#
+                <lb break="no"/>de mit zwang vnd straffe. Die vermanung aber ste#
+                <lb break="no"/>het darinn / das man furhalte Gottes gebot vnd be#
+                <lb break="no"/>fehl / einem iglichen stand auff erden / wie er sie geord
+                <lb break="no"/>net vnd ausgeteilet hat / auffgelegt. Dasselbige sol
+                <lb/>man ansehen vnd gros achten / vnd lust daraus schep
+                <lb break="no"/>ffen / das man von hertzen gerne thue / was einem igli#
+                <lb break="no"/>chen ynn seinem stand zustehet. Als wenn er spricht /
                 <lb/>Du solt vater vnd mutter ehren / solt ein iglich kind /
-                <lb/>knecht / magd / vnterthan &amp;c. dis wort mit freuden an<lb break="no"/>nemen / vnd keinen schatz auff erden höher achten /
-                <lb/>vnd sich duͤncken lassen / wenn er solchs thete / er we#<lb break="no"/>re halb
+                <lb/>knecht / magd / vnterthan &amp;c. dis wort mit freuden an
+                <lb break="no"/>nemen / vnd keinen schatz auff erden höher achten /
+                <lb/>vnd sich duͤncken lassen / wenn er solchs thete / er we#
+                <lb/><fw type="catch">re halb</fw>
 
               <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-a3r.jpg" n="a3r"/>
                      
@@ -181,26 +192,39 @@
                
                <p>
                  <lb/>Denn las nur das nicht die geringste gnade auff
-                 <lb/>erden sein / wenn man dahin kompt / das solchs ym<lb/>hertzen beschlossen ist / vnd das gewissen darauff ste#<lb break="no"/>hen vnd rugen kan. Vnd man solt dem lieben Euan#<lb break="no"/>gelio allein darumb dancken / hold sein vnd ynn allen
+                 <lb/>erden sein / wenn man dahin kompt / das solchs ym
+                 <lb/>hertzen beschlossen ist / vnd das gewissen darauff ste#
+                 <lb break="no"/>hen vnd rugen kan. Vnd man solt dem lieben Euan#
+                 <lb break="no"/>gelio allein darumb dancken / hold sein vnd ynn allen
                  <lb/>ehren halten / wenn man gleich kein ander nutz vnd
-                 <lb/>frucht dauon hette / das es vnser gewissen so versi#<lb break="no"/>chert vnd gewis machet / wie wir leben vnd mit Gott
-                 <lb/>daran seien. Wie sind wir vorhin gelegen ym yr#<lb break="no"/>thum vnd blindheit / da kein funcklin solcher lere ge#<lb break="no"/>leuchtet hat / vnd vns haben yns Teuffels namen la#<lb break="no"/>ssen fuͤren / wie einem iglichen luͤgenprediger getrew#<lb break="no"/>met hat / souiel werck gesuchet / hin vnd her gelauffen /
+                 <lb/>frucht dauon hette / das es vnser gewissen so versi#
+                 <lb break="no"/>chert vnd gewis machet / wie wir leben vnd mit Gott
+                 <lb/>daran seien. Wie sind wir vorhin gelegen ym yr#
+                 <lb break="no"/>thum vnd blindheit / da kein funcklin solcher lere ge#
+                 <lb break="no"/>leuchtet hat / vnd vns haben yns Teuffels namen la#
+                 <lb break="no"/>ssen fuͤren / wie einem iglichen luͤgenprediger getrew#
+                 <lb break="no"/>met hat / souiel werck gesuchet / hin vnd her gelauffen /
                  <lb/>vnsern schweis / geld vnd gut daran gewand vnd hin
                  <lb/>geschuͤttet / hie zu Messen vnd Altar / dort zu Closter /
                  <lb/>vnd bruderschaffte[n] gestifftet / vnd yderman darnach
-                 <lb/>getappet / das er doch gewis wuͤrde / wie er Gott die#<lb break="no"/>nete / vnd ist doch niemand dazu komen / sondern alle
+                 <lb/>getappet / das er doch gewis wuͤrde / wie er Gott die#
+                 <lb break="no"/>nete / vnd ist doch niemand dazu komen / sondern alle
                  <lb/>ym finsternis blieben / Denn da war kein Gott /
                  <lb/>der da gesagt hette / das gefellet mir / das habe ich
                  <lb/>geboten &amp;c. Ja sie haben nichts anders gethan
                  <lb/>vnsere blindenleiter / denn Gottes wort aus den
-                 <lb/>augen gesetzt / von den rechtschaffenen wercken ge#<lb break="no"/>rissen / vnd dafur ynn allen winckeln andere auff#<lb break="no"/>geworffen / Da zu die stende / so er gesetzt hat / umbge<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-a3v.jpg" n="a3v"/>
+                 <lb/>augen gesetzt / von den rechtschaffenen wercken ge#
+                 <lb break="no"/>rissen / vnd dafur ynn allen winckeln andere auff#<lb break="no"/>geworffen / Da zu die stende / so er gesetzt hat /
+                 <lb/><fw type="catch">umbge</fw>
+                 <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-a3v.jpg" n="a3v"/>
         
                  <lb/>vmbgestossen vnd verachtet/gerade als wuste ers ni#<lb break="no"/>cht besser zu ordnen/odder so gut zu machen als wir.
                </p>
         
               <p>
                 <lb/>Darumb mus man nicht vnterlassen ymerdar solch
-                <lb/>Gottes wort ein zu bilden/welchs vns kein sonderli#<lb break="no"/>che grosse schwere werck auffleget/sondern eben auff
+                <lb/>Gottes wort ein zu bilden/welchs vns kein sonderli#
+                <lb break="no"/>che grosse schwere werck auffleget/sondern eben auff
                 <lb/>den stand weiset/darinne wir leben / Das man nicht
                 <lb/>anders suche/sondern mit frolichem gewissen darinne
                 <lb/>bleibe/vnd wisse/das durch solche werck mehr ausge<lb break="no"/>richtet sey/den[n] wen[n] ymand alle Clöster gestiﬀtet/ vnd
@@ -213,21 +237,22 @@
                 <lb/>burgerlichen wesen gehen/ynn sein heissen vnd befehl
                 <lb/>fasset/welchs er wil also angenomen haben/als wenn
                 <lb/>er selbs von hymel erschiene: Was woltestu thuen/
-                <lb/>wenn Christus selbs mit allen Engeln sichtiglich er#<lb break="no"/>ab keme/ vnd hiesse dich daheim das haus keren od#<lb break="no"/>der töpﬀen wasschen? Wie wuͤrdestu dich so selig ach#<lb break="no"/>ten/vnd nicht wissen / wie du dich fur freuden dazu                 <lb/>stellen soltest. Nicht vmb des wercks willen/ sondern
+                <lb/>wenn Christus selbs mit allen Engeln sichtiglich er#<lb break="no"/>ab keme/ vnd hiesse dich daheim das haus keren od#<lb break="no"/>der töpﬀen wasschen? Wie wuͤrdestu dich so selig ach#<lb break="no"/>ten/vnd nicht wissen / wie du dich fur freuden dazu                 
+                <lb/>stellen soltest. Nicht vmb des wercks willen/ sondern
                 <lb/>das du yhm damit wustest zu dienen / der grosser ist                 <lb/>denn hymel vnd erde.
               </p>
               
               <p>
                 <lb/>Wenn man nur solchs bede/chte vnd durch das
-                <lb/>wort
+                <lb/><fw type="catch">wort</fw>
 
               <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-a4r.jpg" n="a4r"/>
                 
-                <lb/>wort vber ſich fuͤre/vnd ansehe/das nicht ein mensch                 <lb/>sondern Gott ym hymel sey/der solchs haben wil vnd
+                <lb/>wort vber sich fuͤre/vnd ansehe/das nicht ein mensch                 <lb/>sondern Gott ym hymel sey/der solchs haben wil vnd
                 <lb/>befilht/kund man ynn eitel spruͤngen hinlauffen/vnd                 <lb/>solch geringe werck/wie man sie achtet/ lieber thuen
                 <lb/>denn kein andere/auffs aller treweste vnd vleissigste.
                 <lb/>Das aber nicht geschicht/machet nichts anders/denn
-                <lb/>das man die werck von dem wort scheidet/vnd Got<lb break="no"/>tes befehl nicht ansehen noch achten wil/Gehen da#<lb/>hin/als blinde schleﬀerige leute / meinen es ſey allein
+                <lb/>das man die werck von dem wort scheidet/vnd Got<lb break="no"/>tes befehl nicht ansehen noch achten wil/Gehen da#<lb/>hin/als blinde schleﬀerige leute / meinen es sey allein
                 <lb/>vmb die werck zuthuen/Vn[d] weil wir sie gering achte[n]<lb/>suchen vnd gaﬀen nach andern/werden wir faul vnd
                 <lb/>verdrossen/thuen nichts mit liebe/trew odder gehor<lb break="no"/>sam/machen vns auch kein gewissen / das wir solchs
                 <lb/>ligen lassen/vnd dem nehisten vntrew/ schaden oder
@@ -245,7 +270,8 @@
                 <lb/>vnd sey gewis/das Gott höher helt/denn wenn er al<lb break="no"/>ler Monche werck vnd heiligkeit hette / welche noch
                 <lb/>nie so weit komen sind/das sie solch eusserlich gerech#<lb break="no"/>tigkeit erlanget hetten/vnd nicht vermogen alle yhr
                 <lb/>wesen vnd wercke/einem iungen kind odder dienst#<lb break="no"/>magd/so aus Gottes befehl eines kinds odder magd
-                <lb/>werck thuet/gleich zu rhuͤmen. O wie ein selige welt                 <lb/>solten
+                <lb/>werck thuet/gleich zu rhuͤmen. O wie ein selige welt                 
+                <lb/><fw type="catch">solten</fw>
 
               <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-a4v.jpg" n="a4v"/>
                 
@@ -257,7 +283,7 @@
         
               <p>
                 <lb/>Vber diese eusserliche fromkeit ist nu ein andere/
-                <lb/>die nicht auſſ erden zu diesem zeitlichen leben gehöret/                 <lb/>sondern allein fur vnd gegen Gott gilt/ vnd vns fuͤ#<lb break="no"/>ret vnd erhelt ynn ihenes leben nach diesem / Denn                 <lb/>ihene stehet ynn wercken/ so dis leben foddert vnter
+                <lb/>die nicht auss erden zu diesem zeitlichen leben gehöret/                 <lb/>sondern allein fur vnd gegen Gott gilt/ vnd vns fuͤ#<lb break="no"/>ret vnd erhelt ynn ihenes leben nach diesem / Denn                 <lb/>ihene stehet ynn wercken/ so dis leben foddert vnter
                 <lb/>den leuten zu vben/gegen ober vnd vnter personen/
                 <lb/>nachbarn vnd nehesten/vnd hat yhren lohn hie auﬀ
                 <lb/>erden/nimpt auch yhr ende mit diesem lebe[n]/ vnd wer                 <lb/>sie nicht helt/bleibt nicht ynn diesem leben. Diese aber
@@ -275,16 +301,17 @@
                 <lb/>zeitlicher guͤter geniessen/ aber dahin kan sie es nicht
                 <lb/>bringen / das sie Gottes gnade vnd vergebung der                 <lb/>sunde erlange / Darumb ob wir gleich die selbige gar
                 <lb/>haben/ muͤssen wir noch viel ein höhers haben / das
-                <lb/>fur Gott bestehe/von sunde vnd bösem gewissen erlö#<lb break="no"/>se vnd
+                <lb/>fur Gott bestehe/von sunde vnd bösem gewissen erlö#
+                <fw type="catch">se und</fw>
 
               <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-b1r.jpg" n="b1r"/>
                 
-                <lb/>se/vnd aus dem tod yns ewige leben setze. Das ist au#<lb break="no"/>ch das einige ſtuͤcke/ oder artikel vnd lere/dauon wir
-                <lb/>Chriſten werde[n] vnd heissen/vnd der vns sondert vnd                 <lb/>scheidet von allen andern heiligen auﬀ erden/ Denn                 <lb/>sie haben alle eine[n] andern grund vnd wesen yhrer hei<lb break="no"/>ligkeit/sonderliche vbung vnd strenges leben &amp;c. od#<lb break="no"/>der andere stende/da ein iglicher sein eigen ampt vnd
+                <lb/>se/vnd aus dem tod yns ewige leben setze. Das ist au#<lb break="no"/>ch das einige stuͤcke/ oder artikel vnd lere/dauon wir
+                <lb/>Christen werde[n] vnd heissen/vnd der vns sondert vnd                 <lb/>scheidet von allen andern heiligen auﬀ erden/ Denn                 <lb/>sie haben alle eine[n] andern grund vnd wesen yhrer hei<lb break="no"/>ligkeit/sonderliche vbung vnd strenges leben &amp;c. od#<lb break="no"/>der andere stende/da ein iglicher sein eigen ampt vnd
                 <lb/>werck hat(wie gesagt ist)welche doch viel höher vnd
                 <lb/>besser sind/denn ihene monchische/selberwelete geist<lb break="no"/>ligkeit. Diese machen auch ein heiligen stand/das
                 <lb/>man solche leut from heisset/als die da thuen was sie
-                <lb/>ſolle[n]/vnd yderman loben mus. Aber der keines macht
+                <lb/>solle[n]/vnd yderman loben mus. Aber der keines macht
                 <lb/>ein Christen / sondern allein das er diesen artikel mit
                 <lb/>dem glauben fasse/ vnd wisse/er sitze vnter dem reich
                 <lb/>der gnaden/da yhn Christus vnter seine fluͤgel geno#<lb break="no"/>me[n]/ vnd on vnterlas vergebung der sunde schencket/
@@ -302,7 +329,9 @@
                 <lb/>Vnd widderferet yhr doch eben die leidige plage/
                 <lb/>das man keine kunst so bald ausgelernet hat/als die#<lb/>se/ Es ist kein höhere predigt / denn von der gnade
                 <lb/>vnd vergebung der sunde / noch sind wir so heillose
-                <lb/>leute/das wenns yemand ein mal gehöret odder gele<lb break="no"/>sen hat/so kan ers/vnd ist bald Meister vnd Doctor/                 <lb/>suchet darnach etwas höhers / als hette ers alles ausge<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-b1v.jpg" n="b1v"/>
+                <lb/>leute/das wenns yemand ein mal gehöret odder gele<lb break="no"/>sen hat/so kan ers/vnd ist bald Meister vnd Doctor/                 <lb/>suchet darnach etwas höhers / als hette ers alles 
+                <lb/><fw type="catch">ausge</fw>
+                <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-b1v.jpg" n="b1v"/>
                 
                 <lb/>ausgerichteti/machet newe rotten vnd spaltung. Ich
                 <lb/>habe nu selbs vber funffzehen iar druͤber gelernet/
@@ -326,7 +355,9 @@
                 <lb/>vnd stehen/ Da suchet vnd zelet man souiel gute wer#<lb break="no"/>ck/ die man gerne thun wolt odder gethan haben/
                 <lb/>Vnd weil man keine findet / hebt das hertz an zu za#<lb break="no"/>gen vnd zweiueln / Das henget so feste an/das auch
                 <lb/>die /so den glauben haben vnd die gnade oder verge#<lb break="no"/>bung der sunde erkennen / mit aller muͤhe vnd erbeit
-                <lb/>sich nicht eraus wircken können/vnd teglich dawid#<lb break="no"/>der fechten muͤssen/ Kurtz/ es ist gar vber menschen synn<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-b2r.jpg" n="b2r"/>
+                <lb/>sich nicht eraus wircken können/vnd teglich dawid#<lb break="no"/>der fechten muͤssen/ Kurtz/ es ist gar vber menschen
+                <lb/><fw type="catch">synn</fw>
+                <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-b2r.jpg" n="b2r"/>
              
                <lb/>sinn vnd verstand/kunst vnd vermögen/das man sich
                <lb/>vber die irdische gerechtigkeit erhebe vnd eraus trete
@@ -358,7 +389,10 @@
              </p>
         
              <p>
-               <lb/>Denn wir sollen Christus reich also ansehen/als ein solch<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-b2v.jpg" n="b2v"/>
+               <lb/>Denn wir sollen Christus reich also ansehen/als ein
+               <lb/><fw type="catch">solch</fw>
+
+               <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-b2v.jpg" n="b2v"/>
                
                <lb/>solch gros gewelb/ia ein grossen weiten himel/da eitel
                <lb/>gnade vnd vergebung leuchtet/vnd die welt vnd alle
@@ -383,8 +417,11 @@
         
             <p>
               <lb/>So sprichstu/Wie denn? wenn ich die sunde teg#<lb break="no"/>lich fuͤle/vnd das gewissen mich verdampt/vnd Got#<lb break="no"/>tes zorn furhelt. Antwort / Darumb sage ich / man               <lb/>solle lernen/das die Christliche gerechtigkeit nichts
-              <lb/>anders ſey/das man nennen oder dencken kan/on al#<lb break="no"/>lein vergebung der sunde/Das ist/ein solch reich oder
-              <lb/>regiment/das nur mit sunden vmbgehet/vnd so vber               <lb/>schwengliche gnade / die allen zorn weg nimpt. Denn<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c1r.jpg" n="c1r"/>
+              <lb/>anders sey/das man nennen oder dencken kan/on al#<lb break="no"/>lein vergebung der sunde/Das ist/ein solch reich oder
+              <lb/>regiment/das nur mit sunden vmbgehet/vnd so vber               <lb/>schwengliche gnade / die allen zorn weg nimpt.
+              <lb/><fw type="catch">Denn</fw>
+
+              <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c1r.jpg" n="c1r"/>
               
               <lb/>Denn daruͤmb heissets vergebung der sunde/das wir fur
               <lb/>Gott rechtschaffene sunder sind/ ia eitel sund sey/was ynn
@@ -409,7 +446,9 @@
               <lb/>eitel sunde die vns verdampt. Daruͤmb nuͤr den Artickel
               <lb/>frisch vnd voll bekand vnd beschlossen/fuͤr der welt mag
               <lb/>ich from sein vnd alles thun/was ich sol/ fur Gott aber ists
-              <lb/>nichts denn eitel sunde vmb dieses Artickels willen / Da# ruͤmb<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c1v.jpg" n="c1v"/>
+              <lb/>nichts denn eitel sunde vmb dieses Artickels willen / Da# 
+              <lb/><fw type="catch">ruͤmb</fw>
+              <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c1v.jpg" n="c1v"/>
               
               <lb/>ruͤmb bin ich ein sunder/ aber ein solcher sunder der eitel ver<lb break="no"/>gebung hat/vnd ynn dem thron sitzet/da eitel gnade regi#<lb break="no"/>giret/wie Psalm. cxvi. sagt/ Sonst were ich ein sunder wie
               <lb/>Judas/ welcher alleine seine sunde vnd keine vergebung               <lb/>sahe/Die Christen aber wieuiel sie sund an yhn sehen/souiel
@@ -434,7 +473,7 @@
               <lb/>Darumb sage ich vnd vermane / die Christen wöllen sein/
               <lb/>das sie ymer damit vmbgehen/kewen/ treiben vnd plew#<lb break="no"/>en/das wir doch einen schmack dauon gewinne[n] / vnd wie
               <lb/>Jacob.1. sagt / Ein anbruch odder erstling seiner creatur
-              <lb/>werden /
+              <lb/><fw type="catch">werden /</fw>
 
             <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c2r.jpg" n="c2r"/>
               
@@ -466,7 +505,10 @@
               <lb/>Solchs wissen vnd gleuben auch allein die Chri#<lb break="no"/>sten/Vnd hie teilen sie sich von allen andern glauben vnd
               <lb/>Gottes dienst auﬀ erden/Den[n] die Juͤden/Tuͤrcken/falsche
               <lb/>Christen vn[d] werckheiligen/rhuͤmen auch das Gott barm#<lb break="no"/>herzig sey/vnd ist kein mensch auﬀ erden / der nicht wisse
-              <lb/>von Gottes gnaden zu sagen / vnd ſeylen doch alle / das               <lb/>sie keine gnade vnd vergebung der sunde erlangen/ Das macht<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c2v.jpg" n="c2v"/>
+              <lb/>von Gottes gnaden zu sagen / vnd ſeylen doch alle / das               <lb/>sie keine gnade vnd vergebung der sunde erlangen/ Das 
+              <lb/><fw type="catch">macht</fw>
+              
+              <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c2v.jpg" n="c2v"/>
               
               <lb/>macht/sie wissen nicht wie man dazu kome/das ist/sie ha#<lb break="no"/>ben den schatz nicht/ynn dem sie ligt/vnd daher sie fleust/
               <lb/>faren ynn yhrer blindheit /vnd wöllens mit yhrem thun/               <lb/>strengen leben vnd eigner heiligkeit ausrichten / damit sie
@@ -487,14 +529,17 @@
             </p>
         
             <p>
-              <lb/>Alſo haben wir wol eitel gnade vnd vergebung aller               <lb/>sunden / aber nyrgend denn durch vnd ynn dem einigen
+              <lb/>Also haben wir wol eitel gnade vnd vergebung aller               <lb/>sunden / aber nyrgend denn durch vnd ynn dem einigen
               <lb/>Christo/da mus es allein gesucht vn[d] geholet werden/Wer
               <lb/>nu mit yrgend einem werck fur Gott kompt / das er solle
               <lb/>ansehen vnd etwas gelten lassen gnade zuerlangen / der
               <lb/>wird anlauﬀen/vnd den kopﬀ zustossen/ia fur gnade eitel
               <lb/>zorn auﬀ sich laden/Daher sihestu/das alle andere mittel
               <lb/>vn[d] wege verdampt sind/als teuﬀels lere/dadurch man die
-              <lb/>leut fuͤret vnd weiset/auﬀ yhre eigen werck odder anderer heiligkeit<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c3r.jpg" n="c3r"/>
+              <lb/>leut fuͤret vnd weiset/auﬀ yhre eigen werck odder anderer 
+              <lb/><fw type="catch">heiligkeit</fw>
+              
+              <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c3r.jpg" n="c3r"/>
               
               <lb/>heiligkeit vnd verdienst/als da sind der heiligen Exempel/
               <lb/>die streng leben vnd orden gefuͤrt /viel gelidden vnd lang
@@ -508,7 +553,7 @@
               <lb/>dich mit yhn schlahen/noch etwas zuschaﬀen haben/ Den[n]<lb/>er ist das lamb Gottes (spricht Johannes) das der welt               <lb/>sunde tregt/ Vn[d] ist kein ander name vnter dem hymel (wie
               <lb/>Petrus Act.4. sagt.)darinn wir können selig werden/ Da#<lb/>her heissen wir auch Christen/das wir yhn haben mit alle               <lb/>seinem verdienst vnd guͤtern / nicht von vnserm thun vnd
               <lb/>wercken/welche wol einen heiligen Cartheuser/Franciscer
-              <lb/>odder Augustiner Muͤnch / einen gehorsamen vnd fast#<lb break="no"/>ler etc. machen vnd nennen/aber nimermehr einen Chri#<lb break="no"/>sten geben können. Sihe/dis ist das ander stuͤck / ſo zu der
+              <lb/>odder Augustiner Muͤnch / einen gehorsamen vnd fast#<lb break="no"/>ler etc. machen vnd nennen/aber nimermehr einen Chri#<lb break="no"/>sten geben können. Sihe/dis ist das ander stuͤck / so zu der
               <lb/>predigt von diesem Artikel gehört.
             </p>
         
@@ -516,7 +561,10 @@
               <lb/>Das dritte/ Wie odder wodurch wird vns nu solche
               <lb/>gerechtickeit heimgebracht/das wir den schatz durch Chri<lb break="no"/>stum erworben empfahen? Hie ist auch auﬀzusehen/das
               <lb/>man recht fare vnd nicht dahin gerate / wie verzeiten et#<lb break="no"/>liche ketzer vnd noch viel irrige geister/furgeben haben/vn[d]<lb/>gemeinet/Gott solte ein sonderlichs mit yhn machen / vnd
-              <lb/>mit einem iglichen durch ein sonderlich liecht vnd heym#<lb break="no"/>liche oﬀenbarung ynwendig ym hertzen handlen/vnd den heiligen<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c3v.jpg" n="c3v"/>
+              <lb/>mit einem iglichen durch ein sonderlich liecht vnd heym#<lb break="no"/>liche oﬀenbarung ynwendig ym hertzen handlen/vnd den 
+              <lb/><fw type="catch">heiligen</fw>
+              
+              <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c3v.jpg" n="c3v"/>
               
               <lb/>heiligen geist geben/ als duͤrﬀte man keines buchstabens/               <lb/>schriﬀt/odder eusserlicher predigt/Darumb sollen wir wis#<lb break="no"/>sen/das Gott so geordnet hat/das niemand sol zur erkent#<lb break="no"/>nis Christi komen/ noch die vergebung durch yhn erwor#<lb break="no"/>ben/oder den heiligen geist empfahen/ on eusserlich oﬀent#<lb break="no"/>lich mittel/Sondern hat solchen schatz ynn das muͤndliche
               <lb/>wort odder predigampt gefasset/vnd wils nicht ym win#<lb break="no"/>ckel odder heimlich ym hertzen ausrichten/sondern oﬀent#<lb break="no"/>lich vnter die leut ausgeschryen vnd ausgeteilt haben/wie
@@ -542,7 +590,10 @@
               <lb/>vergebung der sunde odder die Christliche gerechtickeit er#<lb break="no"/>lange/als ein rohre vnd mittel dadurch Christus vnd seine
               <lb/>gnade vns oﬀenbaret vnd furgetragen/ odder ynn den               <lb/>schos gelegt wird /on welche niemand des schatz ymmer#<lb break="no"/>mehr mochte gewar werden/Denn woher kuͤnd mans wis<lb break="no"/>sen/odder ynn welchs menschen hertz wuͤrd es ymermehr
               <lb/>komen/ das der Christus Gottes son vmb vnsern willen
-              <lb/>von hymel komen/fur vns gestorben vnd vom tod auﬀer<lb break="no"/>standen / vergebung der sunde vnd ewigs leben erlanget/ und uns<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c4r.jpg" n="c4r"/>
+              <lb/>von hymel komen/fur vns gestorben vnd vom tod auﬀer<lb break="no"/>standen / vergebung der sunde vnd ewigs leben erlanget/ 
+              <lb/><fw type="catch">und uns</fw>
+              
+              <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c4r.jpg" n="c4r"/>
               
               <lb/>vnd vns geschencket hette/wenn ers nicht oﬀenbarlich ver<lb break="no"/>kuͤndigen vnd predigen liesse/ Vnd ob er gleich durch sein
               <lb/>leiden vnd tod vns den schatz erworben hat/so kuͤnde doch
@@ -558,7 +609,7 @@
               <lb/>on vnterlas treiben vnd blewen / als das nymer on frucht
               <lb/>abgehet / dazu nymer gnugsam kan verstanden vnd ge#<lb break="no"/>lernet werden. Vnd huͤte sich nuͤr yderman fur den sched#<lb break="no"/>lichen geistern/die es so gering achten/als sey es nicht not
               <lb/>odder nutz zum glauben/odder die es so bald aus gelernet
-              <lb/>haben/vnd vberdruͤſſig werden/bis sie zuletzt dauon falle[n]/
+              <lb/>haben/vnd vberdruͤssig werden/bis sie zuletzt dauon falle[n]/
               <lb/>vnd nichts vom glauben vnd Christo behalten.
             </p>
         
@@ -568,8 +619,12 @@
               <lb/>der sunden/durch Christum vns geschencket/vnd mit dem
               <lb/>glauben durch vnd ynn dem wort empfangen/rein vn[d] blos
               <lb/>on alle vnser werck. Doch nicht also / das ein Christen
-              <lb/>nicht gute werck thun solle vnd muͤsse/Sondern das man               <lb/>sie nicht ynn des glaubens lere menge vnd flechte/vnd mit
-              <lb/>dem schendlichen wohn behenge/ als die zur gerechtickeit fur Gott<pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c4v.jpg" n="c4v"/>
+              <lb/>nicht gute werck thun solle vnd muͤsse/Sondern das man               
+              <lb/>sie nicht ynn des glaubens lere menge vnd flechte/vnd mit
+              <lb/>dem schendlichen wohn behenge/ als die zur gerechtickeit
+              <lb/><fw type="catch">fur Gott</fw>
+              
+              <pb facs="https://raw.githubusercontent.com/huber-emma/Reformation/refs/heads/main/images/arch-8o-g-1530-11/arch-8o-g-1530-11-c4v.jpg" n="c4v"/>
               
               <lb/>fur Gott etwas dienen vnd vermuͤgen / dadurch man beide
               <lb/>die werck vnd glaubens lere beschmeisset vnd verderbt.
